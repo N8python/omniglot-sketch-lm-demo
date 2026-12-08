@@ -1,0 +1,38 @@
+{
+ "batch": 4,
+ "model": "sketch50m_10b",
+ "autoencoder": "masked_w4_aug_ft2_seed0",
+ "codes": 4375,
+ "positions": 64,
+ "pos0": 4375,
+ "img_start": 4439,
+ "img_end": 4440,
+ "bos": 4441,
+ "eos": 4442,
+ "pad": 4443,
+ "levels": [
+  7,
+  5,
+  5,
+  5,
+  5
+ ],
+ "basis": [
+  1,
+  7,
+  35,
+  175,
+  875
+ ],
+ "layers": 16,
+ "kv_heads": 2,
+ "head_dim": 128,
+ "cache": 130,
+ "rope_theta": 1000000.0,
+ "neg": -1000000000.0,
+ "pairs": {
+  "model": "sketch50m_10b_sft_pairs",
+  "file": "lm_step_pairs",
+  "cache": 260
+ }
+}
