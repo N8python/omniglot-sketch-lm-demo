@@ -7,6 +7,8 @@ entirely in the browser with ONNX Runtime Web (WebGPU, falling back to the CPU).
 
 Training code, evaluation and everything needed to reproduce the models: https://github.com/N8python/omniglot-sketch-lm
 
+Full-precision weights: https://huggingface.co/N8Programs/omniglot-sketch-lm
+
 ## What you can do
 
 - **Generate from nothing.** The pretrained model samples the 64 tokens of a 32×32 image in a random order.
