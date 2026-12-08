@@ -1,6 +1,6 @@
 # Sketch model in the browser
 
-Live demo: **https://n8python.github.io/omniglot-sketch-lm-demo/**
+Live demo: **https://n8programs.com/omniglot-sketch-lm-demo/**
 
 A 55M-parameter autoregressive transformer over discrete image tokens, and the autoencoder that makes the tokens, running
 entirely in the browser with ONNX Runtime Web (WebGPU, falling back to the CPU). Nothing is sent to a server.

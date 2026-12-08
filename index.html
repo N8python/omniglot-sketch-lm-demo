@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sketch model in the browser</title>
+<script>/* WebGPU needs a secure page: if served over plain http anywhere but a local server, switch to https */
+if (location.protocol === 'http:' && !['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) location.replace('https:' + location.href.slice(5));</script>
 <style>
   :root { color-scheme: dark; --bg:#141416; --panel:#1d1d21; --line:#33333a; --text:#e8e8ea; --dim:#a5a5ae; --accent:#6ea8ff; --mask:rgba(110,168,255,.30); }
   * { box-sizing: border-box; }
